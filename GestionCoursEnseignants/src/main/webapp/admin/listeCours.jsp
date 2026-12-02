@@ -11,7 +11,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All courses - Kiaalap Dashboard</title>
+    <title>All courses - ENSA Dashboard</title>
 
     <!-- ⚠️ CHEMINS CORRIGÉS ICI -->
     <link rel="icon" type="image/x-icon" href="<%= request.getContextPath() %>/admin/assets/favicon-9EIT7vLh.ico">
@@ -117,7 +117,7 @@
                 </ol>
             </nav>
 
-            <div class="navbar-brand d-lg-none fw-bold me-auto">Kiaalap</div>
+            <div class="navbar-brand d-lg-none fw-bold me-auto">ENSA</div>
             <div class="flex-grow-1 d-none d-lg-block"></div>
 
             <div class="d-flex align-items-center gap-2">
@@ -249,7 +249,7 @@
         <div class="container-fluid">
             <div class="row">
                 <div class="col-md-6">
-                    <p class="mb-0">&copy; 2026 Kiaalap. All rights reserved.</p>
+                    <p class="mb-0">&copy; 2026 ENSA. All rights reserved.</p>
                 </div>
             </div>
         </div>

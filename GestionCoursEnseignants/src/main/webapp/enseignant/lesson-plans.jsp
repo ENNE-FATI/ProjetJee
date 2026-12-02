@@ -189,7 +189,7 @@
         </main>
 
         <footer class="app-footer">
-            <p>© 2024 ENSA · Teacher Portal</p>
+            <p>© 2026 ENSA · Teacher Portal</p>
         </footer>
     </div>
 </div>

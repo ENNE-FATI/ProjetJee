@@ -234,7 +234,7 @@
     </div>
     <div class="copyright text-center">
         <div class="container">
-            <p class="mb-0 text-muted">© 2024 ENSA. All Rights Reserved.</p>
+            <p class="mb-0 text-muted">© 2026 ENSA. All Rights Reserved.</p>
         </div>
     </div>
 </footer>

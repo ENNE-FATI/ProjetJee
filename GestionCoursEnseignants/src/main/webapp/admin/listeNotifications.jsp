@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All Notifications - Kiaalap</title>
+    <title>All Notifications - ENSA</title>
     <link rel="icon" type="image/x-icon" href="${pageContext.request.contextPath}/admin/assets/favicon-9EIT7vLh.ico">
     <script type="module" crossorigin src="${pageContext.request.contextPath}/admin/assets/main-ZZRh_wak.js"></script>
     <link rel="stylesheet" crossorigin href="${pageContext.request.contextPath}/admin/assets/main-BV-wpnXD.css">
@@ -111,7 +111,7 @@
                     <li class="breadcrumb-item active">Notifications</li>
                 </ol>
             </nav>
-            <div class="navbar-brand d-lg-none fw-bold me-auto">Kiaalap</div>
+            <div class="navbar-brand d-lg-none fw-bold me-auto">ENSA</div>
             <div class="flex-grow-1 d-none d-lg-block"></div>
             <div class="d-flex align-items-center gap-2">
                 <div class="dropdown">

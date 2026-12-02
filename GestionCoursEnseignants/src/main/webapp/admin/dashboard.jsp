@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Kiaalap - Modern Education Management Dashboard for Universities">
-    <title>Dashboard - Kiaalap</title>
+    <title>Dashboard - ENSA</title>
 
     <link rel="icon" type="image/x-icon" href="${pageContext.request.contextPath}/admin/assets/favicon-9EIT7vLh.ico">
     <script type="module" crossorigin src="${pageContext.request.contextPath}/admin/assets/main-ZZRh_wak.js"></script>
@@ -116,7 +116,7 @@
                     <li class="breadcrumb-item active">Dashboard</li>
                 </ol>
             </nav>
-            <div class="navbar-brand d-lg-none fw-bold me-auto">Kiaalap</div>
+            <div class="navbar-brand d-lg-none fw-bold me-auto">ENSA</div>
             <div class="flex-grow-1 d-none d-lg-block"></div>
             <div class="d-flex align-items-center gap-2">
                 <div class="dropdown">

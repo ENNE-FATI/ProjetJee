@@ -10,7 +10,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><%= edition ? "Edit" : "Add" %> course - Kiaalap Dashboard</title>
+    <title><%= edition ? "Edit" : "Add" %> course - ENSA Dashboard</title>
 
     <!-- ⚠️ CHEMINS CORRIGÉS ICI -->
     <link rel="icon" type="image/x-icon" href="<%= request.getContextPath() %>/admin/assets/favicon-9EIT7vLh.ico">
@@ -109,7 +109,7 @@
                 </ol>
             </nav>
 
-            <div class="navbar-brand d-lg-none fw-bold me-auto">Kiaalap</div>
+            <div class="navbar-brand d-lg-none fw-bold me-auto">ENSA</div>
             <div class="flex-grow-1 d-none d-lg-block"></div>
 
             <div class="d-flex align-items-center gap-2">

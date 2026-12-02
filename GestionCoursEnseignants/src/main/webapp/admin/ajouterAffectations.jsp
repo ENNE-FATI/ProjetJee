@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Assignment - Kiaalap</title>
+    <title>New Assignment - ENSA</title>
 
     <link rel="icon" type="image/x-icon" href="${pageContext.request.contextPath}/admin/assets/favicon-9EIT7vLh.ico">
     <script type="module" crossorigin src="${pageContext.request.contextPath}/admin/assets/main-ZZRh_wak.js"></script>
@@ -109,7 +109,7 @@
                     <li class="breadcrumb-item active">New Assignment</li>
                 </ol>
             </nav>
-            <div class="navbar-brand d-lg-none fw-bold me-auto">Kiaalap</div>
+            <div class="navbar-brand d-lg-none fw-bold me-auto">ENSA</div>
             <div class="flex-grow-1 d-none d-lg-block"></div>
         </div>
     </header>
@@ -179,9 +179,9 @@
                 <div class="dashboard-row">
                     <div class="dashboard-card">
                         <div class="dashboard-card-body d-flex justify-content-end gap-2">
-                            <a href="${pageContext.request.contextPath}/affectations" class="btn btn-outline-secondary">Annuler</a>
+                            <a href="${pageContext.request.contextPath}/affectations" class="btn btn-outline-secondary">Cancel</a>
                             <button type="submit" class="btn btn-primary">
-                                <i class="bi bi-check-circle me-2"></i>Enregistrer l'affectation
+                                <i class="bi bi-check-circle me-2"></i>Save assignment
                             </button>
                         </div>
                     </div>

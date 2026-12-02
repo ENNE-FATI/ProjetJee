@@ -286,7 +286,7 @@
         </main>
 
         <footer class="app-footer text-center py-4 text-muted small">
-            <p class="mb-0">© 2024 ENSA · Teacher Portal</p>
+            <p class="mb-0">© 2026 ENSA · Teacher Portal</p>
         </footer>
     </div>
 </div>

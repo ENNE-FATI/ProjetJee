@@ -114,7 +114,7 @@
                 </ol>
             </nav>
 
-            <div class="navbar-brand d-lg-none fw-bold me-auto">Kiaalap</div>
+            <div class="navbar-brand d-lg-none fw-bold me-auto">ENSA</div>
             <div class="flex-grow-1 d-none d-lg-block"></div>
 
             <div class="d-flex align-items-center gap-2">
